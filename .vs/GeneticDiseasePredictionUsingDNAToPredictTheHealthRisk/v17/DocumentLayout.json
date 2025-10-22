@@ -1,0 +1,776 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\dnapredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\dnapredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\ijwtsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\ijwtsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\idnapredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\idnapredictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\dnacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\dnacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\predictionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\predictionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnaoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnaoutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnasequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\dnasequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\response\\baseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\response\\baseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\jwtsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\jwtsettingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\settings\\jwtsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\settings\\jwtsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\migrations\\20250625142725_newmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\migrations\\20250625142725_newmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\dnadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\dnadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\idnasequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\idnasequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\icurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\icurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\dnasequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\dnasequencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\patientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\patientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\appdbcontext\\dbappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\appdbcontext\\dbappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\constant\\roleconstant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\application\\constant\\roleconstant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\domain\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|c:\\users\\admin\\source\\repos\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\geneticdiseasepredictionusingdnatopredictthehealthrisk\\migrations\\20250619124739_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}|GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj|solutionrelative:geneticdiseasepredictionusingdnatopredictthehealthrisk\\migrations\\20250619124739_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-04T09:06:43.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DNAController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\DNAController.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\DNAController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\DNAController.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\DNAController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:34:20.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PredictionResult.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\PredictionResult.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\PredictionResult.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\PredictionResult.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\PredictionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:22:04.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DNAData.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAData.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAData.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAData.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:43:57.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DNAOutput.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAOutput.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAOutput.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAOutput.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNAOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:45:42.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\CurrentUser.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:22:51.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAtwCAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T20:21:01.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\PatientService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\PatientService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAXHTRRRftvzIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:11:11.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IJwtSettingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IJwtSettingService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IJwtSettingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IJwtSettingService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IJwtSettingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:39:39.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IAuthService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:04:06.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DNAPredictionService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\DNAPredictionService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\DNAPredictionService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\DNAPredictionService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\DNAPredictionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:27:47.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDNAPredictionService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IDNAPredictionService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IDNAPredictionService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IDNAPredictionService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IDNAPredictionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:28:29.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IPatientService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IPatientService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IService\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:58:20.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:52:06.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Response\\BaseResponse.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Response\\BaseResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Response\\BaseResponse.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Response\\BaseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:51:44.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DNASequence.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNASequence.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNASequence.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNASequence.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\DNASequence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:49:05.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:05:52.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtSettingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\JwtSettingService.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\JwtSettingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\JwtSettingService.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Services\\JwtSettingService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:38:01.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JwtSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Settings\\JwtSetting.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Settings\\JwtSetting.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Settings\\JwtSetting.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Settings\\JwtSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:36:15.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.Development.json",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-25T12:50:49.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Program.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Program.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAtwHAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:42:57.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IDNASequenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IDNASequenceRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IDNASequenceRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IDNASequenceRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IDNASequenceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:39:21.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DNADto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\DNADto.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\DNADto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\DNADto.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\DNADto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:11:54.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:32:10.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.json",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.json",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-19T12:38:48.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwFEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:31:39.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\UserResponse.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\UserResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\UserResponse.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T13:02:17.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250625142725_newMig.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250625142725_newMig.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250625142725_newMig.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250625142725_newMig.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250625142725_newMig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T14:27:25.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\ICurrentUser.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\ICurrentUser.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\ICurrentUser.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\ICurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:21:58.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IRoleRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:28:27.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DbAppContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\AppDbContext\\DbAppContext.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\AppDbContext\\DbAppContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\AppDbContext\\DbAppContext.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\AppDbContext\\DbAppContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwEMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:15:02.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DNASequenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\DNASequenceRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\DNASequenceRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\DNASequenceRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\DNASequenceRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T08:56:02.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:32:58.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Patient.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:44:03.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:09:26.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PatientResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\PatientResponse.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\PatientResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\PatientResponse.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\PatientResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:00:07.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RoleConstant.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Constant\\RoleConstant.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Constant\\RoleConstant.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Constant\\RoleConstant.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Constant\\RoleConstant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:20:07.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250619124739_init.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250619124739_init.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250619124739_init.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250619124739_init.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Migrations\\20250619124739_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:47:41.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IPatientRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:53:19.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUserRepository.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T20:13:48.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Application\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T20:04:00.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T20:06:23.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T12:11:25.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\UserRole.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:44:39.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Role.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:44:17.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\User.cs",
+              "RelativeToolTip": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\\Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:43:34.169Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

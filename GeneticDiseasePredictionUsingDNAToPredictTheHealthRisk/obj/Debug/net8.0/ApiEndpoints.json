@@ -1,0 +1,129 @@
+[
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.DNAController",
+    "Method": "Predict",
+    "RelativePath": "api/DNA/predict/{dnaId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dnaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.DNAController",
+    "Method": "UploadDNASequence",
+    "RelativePath": "api/DNA/upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dnaDto",
+        "Type": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.DTOs.DNADto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.LoginController",
+    "Method": "Login",
+    "RelativePath": "api/Login/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.DTOs.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.PatientController",
+    "Method": "DeletePatient",
+    "RelativePath": "api/Patient/delete-patient",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "patientId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.PatientController",
+    "Method": "GetAllPatient",
+    "RelativePath": "api/Patient/get-all-patients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.PatientController",
+    "Method": "GetPatient",
+    "RelativePath": "api/Patient/get-patient/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.PatientController",
+    "Method": "Register",
+    "RelativePath": "api/Patient/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.DTOs.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.WeatherForecast, GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

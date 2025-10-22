@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk", "GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk\GeneticDiseasePredictionUsingDNAToPredictTheHealthRisk.csproj", "{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F7F21D2-62AA-4D07-B711-3C9B2EEA7B41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67FAB14B-13B0-4A8F-B554-C1BE53D95102}
+	EndGlobalSection
+EndGlobal
